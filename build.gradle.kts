@@ -28,6 +28,11 @@ labyMod {
         description = "Pressing a Configurable Hotkey Automatically Sends Exactly `HGW` into the Chat. no Prefix, no Slash, no extra Text — just `HGW`."
         minecraftVersion = "*"
         version = rootProject.version.toString()
+
+        permission(
+            AddonPermission.FILE_SYSTEM,
+            AddonPermission.EXTERNAL_SERVERS_GET
+        )
     }
 }
 
