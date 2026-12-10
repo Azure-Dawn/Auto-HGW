@@ -1,3 +1,5 @@
+import net.labymod.labygradle.common.internal.labymod.addon.model.AddonPermission
+
 plugins {
     id("net.labymod.labygradle")
     id("net.labymod.labygradle.addon")
