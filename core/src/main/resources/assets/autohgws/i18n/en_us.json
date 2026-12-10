@@ -1,0 +1,12 @@
+{
+  "autohgws": {
+    "settings": {
+      "enabled": {
+        "name": "Enabled"
+      },
+      "hgwKey": {
+        "name": "Send HGW Hotkey"
+      }
+    }
+  }
+}
