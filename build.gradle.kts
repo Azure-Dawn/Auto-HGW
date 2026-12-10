@@ -24,7 +24,7 @@ labyMod {
     }
 
     addonInfo {
-        namespace = "autohgw"
+        namespace = "autohgws"
         displayName = "AutoHGW"
         author = "gvvv"
         description = "Pressing a Configurable Hotkey Automatically Sends Exactly `HGW` into the Chat. no Prefix, no Slash, no extra Text — just `HGW`."
