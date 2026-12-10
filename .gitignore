@@ -1,0 +1,15 @@
+# Java / Gradle
+*.class
+*.log
+.gradle/
+**/build/
+out/
+.idea/
+run/
+*.iml
+hs_err_pid*
+# LabyGradle generated files
+build-data.txt
+.assetsroot
+resources_index.json
+access_widener_index.json
